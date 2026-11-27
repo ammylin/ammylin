@@ -19,9 +19,9 @@ These are collaborative projects; the repositories credit the teams and explain 
 
 ## More to explore
 
-- [Inside a four-neuron model](https://github.com/ammylin/AIPI590_mechanistic_interpretability_wk7): my notebook investigation of activations, output contributions, and neuron ablations.
+- [ML investigations](https://github.com/ammylin/aipi590-ml-investigations): my AIPI 590 work on explainability, adversarial patches, and [a four-neuron sentiment model](https://github.com/ammylin/aipi590-ml-investigations/tree/main/mechanistic-interpretability).
 - [Credit portfolio simulation](https://github.com/ammylin/credit-risk-vasicek-simulation): our Monte Carlo study of how correlated defaults change portfolio losses.
-- [Data engineering teaching](https://github.com/ammylin/IDS706-demo-wk-1): a demo I prepared for practicing Python environments, testing, Docker, and GitHub Actions.
+- [Data engineering teaching](https://github.com/ammylin/data-engineering-teaching): my central collection of Python workflow demos, containerization examples, and data-quality activities, with links to the student starter and pipeline demo.
 - [The DNA dilemma](https://github.com/ammylin/the-dna-dilemma): an interactive ethics discussion co-designed with Tonantzin Real Rojas, with AI-assisted web implementation.
 
 Outside of data science, I play piano, viola, and dizi. [Music and earlier writing](https://ammylin.com/beyond/).
