@@ -1,6 +1,6 @@
 # Hi, I'm Ammy Lin
 
-I'm a master's student in Interdisciplinary Data Science at Duke University, with a background in mathematics and Chinese from Carleton College. My projects span machine learning, statistical analysis, and the data pipelines that support them.
+I'm a master's student in Interdisciplinary Data Science at Duke University, with a background in mathematics and Chinese from Carleton College. My projects span machine learning, time-series analysis, statistical modeling, and data engineering.
 
 At Duke, I study how language-model agents' statements compare with their actions and teach data engineering as a graduate TA.
 
@@ -10,6 +10,8 @@ At Duke, I study how language-model agents' statements compare with their action
 
 | Project | What we explored |
 | --- | --- |
+| [How oil prices reach the gas pump](https://github.com/ammylin/regional-oil-gas-ts) | Studied how oil-price changes pass through to East Coast and Midwest gasoline prices using VECM and SVAR models. **R, Quarto** |
+| [Flood-risk modeling](https://github.com/ammylin/flood-risk-modeling) | Compared predictive models and simulated parametric-insurance payout rules using synthetic flood-risk data. **XGBoost, SHAP, scikit-learn** |
 | [Sparse neural network training](https://github.com/ammylin/sparse-nn-training) | Compared static sparsity, SET, and RigL on CIFAR-10 with a ResNet-20 model. **PyTorch** |
 | [Sparkify music recommendations](https://github.com/ammylin/Sparkify-recommendation-pipeline_DE) | Connected track metadata, simulated listening activity, scheduled recommendations, and a dashboard. **Airflow, PostgreSQL, Streamlit** |
 | [Housing vouchers and neighborhood choice](https://github.com/ammylin/safmr-housing-mobility-analysis) | Studied a housing-policy change using a tract-level panel, difference-in-differences, and checks of pre-policy trends. **Python, GeoPandas** |
