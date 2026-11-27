@@ -1,8 +1,6 @@
-# Hi, I'm Ammy Lin
+# Hi, I'm Ammy! 
 
 I'm a master's student in Interdisciplinary Data Science at Duke University, with a background in mathematics and Chinese from Carleton College. My projects span machine learning, time-series analysis, statistical modeling, and data engineering.
-
-At Duke, I study how language-model agents' statements compare with their actions and teach data engineering as a graduate TA.
 
 [Website and project writeups](https://ammylin.com) · [LinkedIn](https://www.linkedin.com/in/ammy-lin/)
 
@@ -25,5 +23,3 @@ These are collaborative projects; the repositories credit the teams and explain 
 - [Credit portfolio simulation](https://github.com/ammylin/credit-risk-vasicek-simulation): our Monte Carlo study of how correlated defaults change portfolio losses.
 - [Data engineering teaching](https://github.com/ammylin/data-engineering-teaching): my central collection of Python workflow demos, containerization examples, and data-quality activities, with links to the student starter and pipeline demo.
 - [The DNA dilemma](https://github.com/ammylin/the-dna-dilemma): an interactive ethics discussion co-designed with Tonantzin Real Rojas, with AI-assisted web implementation.
-
-Outside of data science, I play piano, viola, and dizi. [Music and earlier writing](https://ammylin.com/beyond/).
