@@ -1,13 +1,8 @@
-# Hi, I'm Ammy!
+# Hi, I'm Ammy! 
+
+I'm a data science graduate student at Duke University. Read more about me on my website or LinkedIn, linked below, and say hi! 
 
 [Website and project writeups](https://ammylin.com) · [LinkedIn](https://www.linkedin.com/in/ammy-lin/)
-
-## About me
-
-- Master's student in **Interdisciplinary Data Science at Duke University**.
-- Background in **mathematics and Chinese from Carleton College**.
-- Interested in time-series analysis, statistical modeling, machine learning, and the data pipelines that support them.
-
 ---
 
 ## Projects
