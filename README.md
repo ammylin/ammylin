@@ -45,7 +45,7 @@ Several projects are collaborative; the repositories credit the teams and explai
 
 | Area | Tools |
 | --- | --- |
-| Languages | Python · R · SQL |
+| Languages | Python · R · SQL · Java · HTML|
 | Machine learning & interpretation | PyTorch · scikit-learn · XGBoost · SHAP · LIME |
 | Analysis & reporting | NumPy · pandas · GeoPandas · Quarto |
 | Pipelines & applications | Apache Airflow · PostgreSQL · Streamlit |
